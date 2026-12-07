@@ -1,0 +1,7 @@
+JAVASCRIPT BASICS
+
+JavaScript adds interactivity to webpages.
+Variables can be declared using let, const, or var.
+Functions are reusable blocks of code.
+DOM means Document Object Model and lets scripts update webpage content.
+Events include click, submit, input, and change.

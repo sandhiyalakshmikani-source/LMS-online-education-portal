@@ -1,0 +1,6 @@
+PYTHON PROGRAMMING NOTES
+
+Python is a high-level programming language.
+Variables store values. Common types include int, float, str, and bool.
+Use if/elif/else for decisions and for/while for loops.
+Functions are defined using def.

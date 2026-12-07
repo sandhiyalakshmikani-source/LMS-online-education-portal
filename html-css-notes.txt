@@ -1,0 +1,6 @@
+HTML & CSS FUNDAMENTALS
+
+HTML structures a webpage using elements and tags.
+Common tags: html, head, title, body, h1, p, a, img, div.
+CSS styles webpages. Example: h1 { color: navy; font-size: 32px; }
+CSS can be added inline, internally, or through an external stylesheet.
